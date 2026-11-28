@@ -1,6 +1,12 @@
 {
-  "actualizado_local": "2026-11-28T04:15:21.376551+01:00",
+  "actualizado_local": "2026-11-28T17:09:08.959045+01:00",
   "bloqueos": [
+    {
+      "id": "6080ace3876c8206f41c4197",
+      "jugador": "Blanco",
+      "posicion": "centrocampista",
+      "vence_local": "2026-11-28T23:59:59.999000+01:00"
+    },
     {
       "id": "5f36db010b759303ff680104",
       "jugador": "Iván Martín",
@@ -21,9 +27,9 @@
     }
   ],
   "proxima_renovacion": {
-    "jugador": "Iván Martín",
-    "vence_local": "2026-11-29T16:38:15.723000+01:00",
-    "despertar_principal_local": "2026-11-29T15:38:15.723000+01:00",
-    "respaldo_local": "2026-11-29T16:18:15.723000+01:00"
+    "jugador": "Blanco",
+    "vence_local": "2026-11-28T23:59:59.999000+01:00",
+    "despertar_principal_local": "2026-11-28T22:59:59.999000+01:00",
+    "respaldo_local": "2026-11-28T23:39:59.999000+01:00"
   }
 }
