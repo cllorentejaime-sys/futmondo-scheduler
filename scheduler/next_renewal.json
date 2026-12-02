@@ -1,5 +1,5 @@
 {
-  "actualizado_local": "2026-12-02T05:18:43.336268+01:00",
+  "actualizado_local": "2026-12-02T17:44:24.691324+01:00",
   "bloqueos": [
     {
       "id": "61122ac42806395bcad477f0",
@@ -12,12 +12,6 @@
       "jugador": "Oblak",
       "posicion": "portero",
       "vence_local": "2026-12-03T12:37:22.595000+01:00"
-    },
-    {
-      "id": "5f36db010b759303ff680104",
-      "jugador": "Iván Martín",
-      "posicion": "centrocampista",
-      "vence_local": "2026-12-06T16:38:15.723000+01:00"
     }
   ],
   "proxima_renovacion": {
