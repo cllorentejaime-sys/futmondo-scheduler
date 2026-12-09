@@ -1,5 +1,5 @@
 {
-  "actualizado_local": "2026-12-09T06:33:21.014852+01:00",
+  "actualizado_local": "2026-12-09T23:20:58.142287+01:00",
   "bloqueos": [
     {
       "id": "65e3820705716403fe13d771",
@@ -29,7 +29,7 @@
   "proxima_renovacion": {
     "jugador": "Sangare",
     "vence_local": "2026-12-09T23:59:59.999000+01:00",
-    "despertar_principal_local": "2026-12-09T22:59:59.999000+01:00",
+    "despertar_principal_local": "2026-12-09T23:22:00+01:00",
     "respaldo_local": "2026-12-09T23:39:59.999000+01:00"
   }
 }
