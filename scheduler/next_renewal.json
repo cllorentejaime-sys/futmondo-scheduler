@@ -1,12 +1,6 @@
 {
-  "actualizado_local": "2026-12-14T10:29:49.377708+01:00",
+  "actualizado_local": "2026-12-15T04:31:12.815340+01:00",
   "bloqueos": [
-    {
-      "id": "66cfa0f08be9a7041ad309f9",
-      "jugador": "Jon Martín",
-      "posicion": "defensa",
-      "vence_local": "2026-12-14T23:59:59.999000+01:00"
-    },
     {
       "id": "5b34abe685664b531d0b6277",
       "jugador": "Jorge De Frutos",
@@ -33,9 +27,9 @@
     }
   ],
   "proxima_renovacion": {
-    "jugador": "Jon Martín",
-    "vence_local": "2026-12-14T23:59:59.999000+01:00",
-    "despertar_principal_local": "2026-12-14T22:59:59.999000+01:00",
-    "respaldo_local": "2026-12-14T23:39:59.999000+01:00"
+    "jugador": "Jorge De Frutos",
+    "vence_local": "2026-12-15T20:59:28.863000+01:00",
+    "despertar_principal_local": "2026-12-15T19:59:28.863000+01:00",
+    "respaldo_local": "2026-12-15T20:39:28.863000+01:00"
   }
 }
