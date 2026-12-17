@@ -1,18 +1,6 @@
 {
-  "actualizado_local": "2026-12-17T02:48:38.242442+01:00",
+  "actualizado_local": "2026-12-17T15:14:15.461795+01:00",
   "bloqueos": [
-    {
-      "id": "61122ac42806395bcad477f0",
-      "jugador": "Brugué",
-      "posicion": "delantero",
-      "vence_local": "2026-12-17T12:10:03.047000+01:00"
-    },
-    {
-      "id": "520243d0d7a595bd3700001f",
-      "jugador": "Oblak",
-      "posicion": "portero",
-      "vence_local": "2026-12-17T12:37:22.595000+01:00"
-    },
     {
       "id": "65e3820705716403fe13d771",
       "jugador": "Sangare",
@@ -24,12 +12,24 @@
       "jugador": "Jorge De Frutos",
       "posicion": "centrocampista",
       "vence_local": "2026-12-22T22:23:39.660000+01:00"
+    },
+    {
+      "id": "61122ac42806395bcad477f0",
+      "jugador": "Brugué",
+      "posicion": "delantero",
+      "vence_local": "2026-12-24T12:10:03.047000+01:00"
+    },
+    {
+      "id": "520243d0d7a595bd3700001f",
+      "jugador": "Oblak",
+      "posicion": "portero",
+      "vence_local": "2026-12-24T12:37:22.595000+01:00"
     }
   ],
   "proxima_renovacion": {
-    "jugador": "Brugué",
-    "vence_local": "2026-12-17T12:10:03.047000+01:00",
-    "despertar_principal_local": "2026-12-17T11:10:03.047000+01:00",
-    "respaldo_local": "2026-12-17T11:50:03.047000+01:00"
+    "jugador": "Sangare",
+    "vence_local": "2026-12-20T22:30:01.404000+01:00",
+    "despertar_principal_local": "2026-12-20T21:30:01.404000+01:00",
+    "respaldo_local": "2026-12-20T22:10:01.404000+01:00"
   }
 }
