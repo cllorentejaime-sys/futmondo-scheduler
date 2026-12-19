@@ -1,6 +1,18 @@
 {
-  "actualizado_local": "2026-12-19T01:19:57.184598+01:00",
+  "actualizado_local": "2026-12-19T14:08:24.816234+01:00",
   "bloqueos": [
+    {
+      "id": "504e58594d8bec9a67000106",
+      "jugador": "Galarreta",
+      "posicion": "centrocampista",
+      "vence_local": "2026-12-19T23:59:59.999000+01:00"
+    },
+    {
+      "id": "594ad95d4ba3892d2226454c",
+      "jugador": "Bernardo Silva",
+      "posicion": "centrocampista",
+      "vence_local": "2026-12-19T23:59:59.999000+01:00"
+    },
     {
       "id": "65e3820705716403fe13d771",
       "jugador": "Sangare",
@@ -27,9 +39,9 @@
     }
   ],
   "proxima_renovacion": {
-    "jugador": "Sangare",
-    "vence_local": "2026-12-20T22:30:01.404000+01:00",
-    "despertar_principal_local": "2026-12-20T21:30:01.404000+01:00",
-    "respaldo_local": "2026-12-20T22:10:01.404000+01:00"
+    "jugador": "Galarreta",
+    "vence_local": "2026-12-19T23:59:59.999000+01:00",
+    "despertar_principal_local": "2026-12-19T22:59:59.999000+01:00",
+    "respaldo_local": "2026-12-19T23:39:59.999000+01:00"
   }
 }
