@@ -1,12 +1,6 @@
 {
-  "actualizado_local": "2026-12-27T22:43:15.566450+01:00",
+  "actualizado_local": "2026-12-28T01:55:57.702895+01:00",
   "bloqueos": [
-    {
-      "id": "5f14b970f8e4ae03c1f96475",
-      "jugador": "Aimar Oroz",
-      "posicion": "centrocampista",
-      "vence_local": "2026-12-27T23:59:59.999000+01:00"
-    },
     {
       "id": "66c7c242f119260402e25f8f",
       "jugador": "Logan Costa",
@@ -33,9 +27,9 @@
     }
   ],
   "proxima_renovacion": {
-    "jugador": "Aimar Oroz",
-    "vence_local": "2026-12-27T23:59:59.999000+01:00",
-    "despertar_principal_local": "2026-12-27T22:59:59.999000+01:00",
-    "respaldo_local": "2026-12-27T23:39:59.999000+01:00"
+    "jugador": "Logan Costa",
+    "vence_local": "2026-12-30T00:44:12.811000+01:00",
+    "despertar_principal_local": "2026-12-29T23:44:12.811000+01:00",
+    "respaldo_local": "2026-12-30T00:24:12.811000+01:00"
   }
 }
