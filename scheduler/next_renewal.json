@@ -1,23 +1,35 @@
 {
-  "actualizado_local": "2026-12-31T02:38:58.303095+01:00",
+  "actualizado_local": "2026-12-31T16:15:33.726136+01:00",
   "bloqueos": [
+    {
+      "id": "5b34abe685664b531d0b6277",
+      "jugador": "Jorge De Frutos",
+      "posicion": "centrocampista",
+      "vence_local": "2027-01-07T08:20:22.601000+01:00"
+    },
+    {
+      "id": "66c7c242f119260402e25f8f",
+      "jugador": "Logan Costa",
+      "posicion": "defensa",
+      "vence_local": "2027-01-07T08:21:44.536000+01:00"
+    },
     {
       "id": "61122ac42806395bcad477f0",
       "jugador": "Brugué",
       "posicion": "delantero",
-      "vence_local": "2026-12-31T12:10:03.047000+01:00"
+      "vence_local": "2027-01-07T12:10:03.047000+01:00"
     },
     {
       "id": "520243d0d7a595bd3700001f",
       "jugador": "Oblak",
       "posicion": "portero",
-      "vence_local": "2026-12-31T12:37:22.595000+01:00"
+      "vence_local": "2027-01-07T12:37:22.595000+01:00"
     }
   ],
   "proxima_renovacion": {
-    "jugador": "Brugué",
-    "vence_local": "2026-12-31T12:10:03.047000+01:00",
-    "despertar_principal_local": "2026-12-31T11:10:03.047000+01:00",
-    "respaldo_local": "2026-12-31T11:50:03.047000+01:00"
+    "jugador": "Jorge De Frutos",
+    "vence_local": "2027-01-07T08:20:22.601000+01:00",
+    "despertar_principal_local": "2027-01-07T07:20:22.601000+01:00",
+    "respaldo_local": "2027-01-07T08:00:22.601000+01:00"
   }
 }
